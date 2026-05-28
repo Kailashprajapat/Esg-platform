@@ -1,0 +1,6 @@
+Django
+djangorestframework
+pandas
+psycopg2-binary
+django-cors-headers
+python-dotenv
